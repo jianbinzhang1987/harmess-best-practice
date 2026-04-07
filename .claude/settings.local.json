@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git clone:*)",
+      "Read(//c/Users/Administrator/.claude/skills/gstack/**)",
+      "Bash(./setup)",
+      "Bash(powershell:*)",
+      "Bash(bun --version)",
+      "Bash(export PATH=\"$HOME/.bun/bin:$PATH\")"
+    ]
+  }
+}
