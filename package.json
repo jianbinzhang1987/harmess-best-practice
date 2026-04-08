@@ -1,0 +1,36 @@
+{
+  "name": "devparadigm",
+  "version": "0.1.0",
+  "description": "AI-assisted development paradigm configuration engine for teams",
+  "type": "module",
+  "bin": {
+    "devparadigm": "./dist/bin/devparadigm.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.9.1",
+    "commander": "^12.1.0",
+    "handlebars": "^4.7.8",
+    "js-yaml": "^4.1.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist/",
+    "paradigms/"
+  ]
+}

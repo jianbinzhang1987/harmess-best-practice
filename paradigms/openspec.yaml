@@ -1,0 +1,27 @@
+name: OpenSpec
+version: "1.0"
+description: "规格驱动开发 — 不写 Spec，AI 禁止动工"
+rules:
+  - id: spec-first
+    description: "所有需求必须先写成 /docs/specs/ 下的 .md 文件"
+    severity: mandatory
+    template_sections:
+      - objectives
+      - constraints
+      - exclusions
+      - acceptance_criteria
+  - id: spec-review
+    description: "Spec 必须经过至少一人审核后才能进入开发"
+    severity: mandatory
+    template_sections: []
+  - id: spec-lifecycle
+    description: "遵循 Propose → Define → Apply → Archive 的严格生命周期"
+    severity: recommended
+    template_sections: []
+outputs:
+  - target: CLAUDE.md
+    section: "## 规格驱动开发"
+  - target: workflow.md
+    section: "### 需求阶段"
+  - target: checklist.md
+    section: "### Spec 审查"

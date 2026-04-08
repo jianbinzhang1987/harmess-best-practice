@@ -1,0 +1,33 @@
+name: Superpowers
+version: "1.0"
+description: "超能力法则 — 强制 TDD 和 Git 分支隔离"
+rules:
+  - id: git-branch-isolation
+    description: "AI 必须在独立的 Git 分支中工作，禁止直接修改主分支"
+    severity: mandatory
+    template_sections: []
+  - id: tdd-mandatory
+    description: "核心业务代码必须先写测试用例（TDD）"
+    severity: mandatory
+    template_sections: []
+  - id: test-coverage
+    description: "测试覆盖率目标：核心模块 >= 80%"
+    severity: recommended
+    template_sections: []
+  - id: incremental-generation
+    description: "禁止一次性生成超过 3 个文件"
+    severity: mandatory
+    template_sections: []
+  - id: human-review-required
+    description: "所有 AI 生成的代码必须经过人工审查后才能合并"
+    severity: mandatory
+    template_sections: []
+outputs:
+  - target: CLAUDE.md
+    section: "## 测试驱动"
+  - target: cursorrules
+    section: "## 检查项"
+  - target: workflow.md
+    section: "### 开发阶段"
+  - target: checklist.md
+    section: "### 代码审查"

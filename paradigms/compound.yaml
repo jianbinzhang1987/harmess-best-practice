@@ -1,0 +1,27 @@
+name: Compound Engineering
+version: "1.0"
+description: "复利工程 — 经验沉淀和知识复用"
+rules:
+  - id: learning-capture
+    description: "遇到 AI 犯错，修复后在 ./docs/learnings/ 下记录"
+    severity: mandatory
+    template_sections: []
+  - id: learning-format
+    description: "格式：日期 | 问题 | 原因 | 解决方案 | 规则"
+    severity: mandatory
+    template_sections: []
+  - id: weekly-review
+    description: "每周 Review learnings，提炼新的规则加入项目规范"
+    severity: recommended
+    template_sections: []
+  - id: scaffold-first
+    description: "第一步永远是生成空函数/类型接口骨架，提交审核后再填业务逻辑"
+    severity: mandatory
+    template_sections: []
+outputs:
+  - target: CLAUDE.md
+    section: "## 经验沉淀"
+  - target: workflow.md
+    section: "### Review 阶段"
+  - target: checklist.md
+    section: "### 经验沉淀审查"
